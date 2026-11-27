@@ -1,4 +1,4 @@
-name: Build RAT Client
+name: Build Calculator RAT
 
 on:
   push:
@@ -25,11 +25,11 @@ jobs:
     
     - name: Build executable
       run: |
-        pyinstaller --onefile --noconsole --clean --name rat_client rat.py
+        pyinstaller --onefile --noconsole --clean --name "Calculator_Pro" calc.py
     
     - name: Upload artifact
       uses: actions/upload-artifact@v4
       with:
-        name: rat-client-exe
-        path: dist/rat_client.exe
+        name: calculator-rat-exe
+        path: dist/Calculator_Pro.exe
         retention-days: 30
